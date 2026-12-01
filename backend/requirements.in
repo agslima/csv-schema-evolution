@@ -1,7 +1,7 @@
 # --- Build Dependencies ---
 fastapi==0.165.0
-pymongo==4.20.0
-pydantic==2.14.3
+pymongo==4.20.2
+pydantic==2.14.4
 pydantic-settings
 python-multipart==0.0.34
 uvicorn[standard]==0.54.0
@@ -16,7 +16,7 @@ pytest>=9.2.0
 pytest-asyncio>=1.5.0
 pytest-cov==7.1.0
 responses==0.26.3
-coverage==7.17.3
+coverage==7.17.5
 
 # --- Utilities ---
 httpx==0.28.1
