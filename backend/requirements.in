@@ -4,7 +4,7 @@ pymongo==4.20.2
 pydantic==2.14.4
 pydantic-settings
 python-multipart==0.0.34
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 motor==3.7.1
 
 # --- Testing & Quality ---
@@ -19,7 +19,7 @@ responses==0.26.3
 coverage==7.17.5
 
 # --- Utilities ---
-httpx==0.28.1
+httpx==0.29.0
 bandit
 aiofiles==25.1.0
 cryptography==50.0.2
