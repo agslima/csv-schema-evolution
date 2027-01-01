@@ -1,5 +1,5 @@
 # --- Build Dependencies ---
-fastapi==0.168.4
+fastapi==0.170.3
 pymongo==4.20.3
 pydantic==2.14.4
 pydantic-settings
@@ -16,7 +16,7 @@ pytest>=9.2.0
 pytest-asyncio>=1.5.0
 pytest-cov==7.1.0
 responses==0.26.3
-coverage==7.18.0
+coverage==7.18.1
 
 # --- Utilities ---
 httpx==0.29.0
